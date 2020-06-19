@@ -30,4 +30,9 @@
       Missing side menu bar in Preferences, install: Help -> Install New Software, search for wtp, 
       expand Web Tools Platform (WTP), choose Eclipse Web Developer tools and install
 
+## Configuration
+* @ConfigurationProperties(prefix ="")
+* @Value
+* @PropertySource(value="classpath:person.properties"): used to separate config into smaller groups of files
+
 
