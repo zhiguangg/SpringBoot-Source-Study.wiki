@@ -75,5 +75,5 @@ person.dog.name={$perons.hello:hello}_dog
 ```
 ### active with profile
 1. spring.profile.active=dev
-2. commandline: program argument --spring.profile.active=dev
+2. commandline: program argument --spring.profiles.active=dev
   
