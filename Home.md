@@ -73,5 +73,7 @@ ${random.int(10)}, ${random.int[1024,65536]}
 person.dog.name={$perons.hello:hello}_dog
 ...
 ```
-
+### active with profile
+1. spring.profile.active=dev
+2. commandline: program argument --spring.profile.active=dev
   
