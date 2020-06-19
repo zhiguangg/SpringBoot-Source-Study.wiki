@@ -33,6 +33,6 @@
 ## Configuration
 * @ConfigurationProperties(prefix ="")
 * @Value
-* @PropertySource(value="classpath:person.properties"): used to separate config into smaller groups of files
+* @PropertySource(value="{classpath:person.properties"}): used to separate config into smaller groups of files
 
 
