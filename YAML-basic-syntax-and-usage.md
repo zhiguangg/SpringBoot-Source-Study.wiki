@@ -30,5 +30,7 @@
      - cat
      - dog
      - pig
+
+   pets: [cat,dog,pig]
   ```
 ### 
