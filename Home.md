@@ -34,5 +34,31 @@
 * @ConfigurationProperties(prefix ="")
 * @Value
 * @PropertySource(value="{classpath:person.properties"}): used to separate config into smaller groups of files
+```
+@PropertySource(value="classpath:person.properties")
+@Component
+@ConfigurationProperties(prefix="person")
+public class Person {
 
+	private String lastName;
+	private Integer age;
+	private Boolean boss;
+	private Date birth;
+	
+	private Map<String, Object> map;
+	private List<Object> lists;
+	private Dog dog;
+
+* person.properties:
+person.lastName=\u5F20\u4E09
+person.age=18
+person.boss=false
+person.birth=2020/06/19
+person.map.k1=v1
+person.map.k2=12
+person.lists=lisi,wangwu,zhaoliu
+person.dog.name=little dog
+person.dog.age=2
+```
+* @ImportResource: import spring config files
 
