@@ -60,5 +60,18 @@ person.lists=lisi,wangwu,zhaoliu
 person.dog.name=little dog
 person.dog.age=2
 ```
-* @ImportResource: import spring config files
+* @ImportResource(location={"classpath:beans.xml"}): import spring config files
+## placeholder in configuration
+* configuring random number
+```
+${random.value}, ${random.int}, ${random.long}
+${random.int(10)}, ${random.int[1024,65536]}
+```
+* placeholder gets predefined value, if not exist can have default value
+```
+...
+person.dog.name={$perons.hello:hello}_dog
+...
+```
 
+  
