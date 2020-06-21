@@ -80,3 +80,14 @@ person.dog.name={$perons.hello:hello}_dog
    ```   
      java -jar spring-boot-01-helloWorld-quick-0.0.1-SNAPSHOT.jar --spring.profiles.active=prod
    ```
+### application.properties location: priority high to low
+* file:./config
+* file:./
+* classpath:./config
+* classpath:./
+
+high priority will override low priority, if not exist in high, low priority will load too (compliment)
+spring.config.location: after project packaged, load config from commandline.
+   ```   
+     java -jar spring-boot-01-helloWorld-quick-0.0.1-SNAPSHOT.jar --spring.config.location=G:/application.properties
+   ```
