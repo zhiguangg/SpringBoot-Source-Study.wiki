@@ -91,3 +91,11 @@ spring.config.location: after project packaged, load config from commandline.
    ```   
      java -jar spring-boot-01-helloWorld-quick-0.0.1-SNAPSHOT.jar --spring.config.location=G:/application.properties
    ```
+### external configuration: 17 location according to [Spring Documentation](https://docs.spring.io/spring-boot/docs/2.1.15.RELEASE/reference/html/boot-features-external-config.html#boot-features-external-config-random-values). Most useful are below:
+* commandline.
+with profile
+* Profile-specific application properties outside of your packaged jar (application-{profile}.properties and YAML variants).
+* Profile-specific application properties packaged inside your jar (application-{profile}.properties and YAML variants).
+without profile
+* Application properties outside of your packaged jar (application.properties and YAML variants).
+* Application properties packaged inside your jar (application.properties and YAML variants).
