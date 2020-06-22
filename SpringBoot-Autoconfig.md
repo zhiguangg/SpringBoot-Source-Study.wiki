@@ -13,7 +13,7 @@
                    * List<String> factoryNames = loadFactoryNames(factoryClass, classLoaderToUse);
                      * String factoryClassName = factoryClass.getName();
 
-		     * return loadSpringFactories(classLoader).getOrDefault(factoryClassName, Collections.emptyList());
+		             * return loadSpringFactories(classLoader).getOrDefault(factoryClassName, Collections.emptyList());
                       *Enumeration<URL> urls = (classLoader != null ?
 					classLoader.getResources(FACTORIES_RESOURCE_LOCATION) :
 					ClassLoader.getSystemResources(FACTORIES_RESOURCE_LOCATION));
