@@ -18,3 +18,4 @@
 					classLoader.getResources(FACTORIES_RESOURCE_LOCATION) :
 					ClassLoader.getSystemResources(FACTORIES_RESOURCE_LOCATION));
                       *public static final String FACTORIES_RESOURCE_LOCATION = "META-INF/spring.factories";
+                        iterate through META-INT/spring.factories, convert to properties
