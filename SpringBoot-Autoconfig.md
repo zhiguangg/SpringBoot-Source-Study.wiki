@@ -19,3 +19,4 @@
 					ClassLoader.getSystemResources(FACTORIES_RESOURCE_LOCATION));
                       *public static final String FACTORIES_RESOURCE_LOCATION = "META-INF/spring.factories";
                         iterate through META-INT/spring.factories, convert to properties
+### add all xxxAutoConfiguration in EnableAutoConfigurations from classpath META-INT/spring.factories into IOC container and use them to do auto configuration
