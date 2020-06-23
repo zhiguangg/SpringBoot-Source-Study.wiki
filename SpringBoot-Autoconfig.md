@@ -20,3 +20,8 @@
                       *public static final String FACTORIES_RESOURCE_LOCATION = "META-INF/spring.factories";
                         iterate through META-INT/spring.factories, convert to properties
 ### In summary, add all xxxAutoConfiguration in EnableAutoConfigurations from classpath META-INF/spring.factories into IOC container and use them to do auto configuration
+
+### ConditionalOn: @EnableAutoConfigurations have lots of xxxAutoConfiguration, will not take effect unless @ConditionalOnxxx is true. 
+
+How to know which AutoConfiguration is taking effect?
+debug=true, console will generate AUTO-CONFIGURATION REPORT: Positive matches and Negative matches, then can look into specific properties.
